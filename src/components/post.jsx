@@ -1,6 +1,6 @@
 import classes from "./post.module.css";
 
-function Post(props) {
+function Post({author, body}) {
     // const names = ["Anurag", "Varma"]; 
     // const r= Math.random();
 
@@ -8,8 +8,8 @@ function Post(props) {
 
     return (
         <div className={classes.post}>
-            <p className={classes.text}>{props.message}</p>
-            <p className={classes.author}>{props.author}</p>
+            <p className={classes.author}>{author}:</p>
+            <p className={classes.text}>{body}</p>            
         </div>
     );
 }
