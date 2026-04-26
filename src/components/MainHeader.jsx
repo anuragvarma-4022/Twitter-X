@@ -1,20 +1,24 @@
 import { MdPostAdd, MdMessage } from 'react-icons/md';
 
 import classes from './MainHeader.module.css';
+import { Link } from 'react-router-dom';
 
 
-function MainHeader({ onCreatePost }) {
+function MainHeader() {
   return (
     <header className={classes.header}>
-      <h1 className={classes.logo}>
-        <MdMessage />
-        Vite js components are fun!
-      </h1>
+      <div className={classes.brand}>
+        <h1 className={classes.logo}>
+          <MdMessage />
+          Twitter-X
+        </h1>
+        <h3 className={classes.subtitle}>Let the world know...</h3>
+      </div>
       <p>
-        <button className={classes.button} onClick={onCreatePost}>
+        <Link to="/new-post" className={classes.button} >
           <MdPostAdd size={18} />
           New Post
-        </button>
+        </Link>
       </p>
     </header>
   );
